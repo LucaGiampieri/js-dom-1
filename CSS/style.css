@@ -1,0 +1,22 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+
+.button{
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+}
