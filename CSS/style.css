@@ -9,6 +9,10 @@
     display: none;
 }
 
+.displayBlock{
+    display: block;
+}
+
 .sectionContainer{
     display: flex;
     justify-content: space-evenly;
