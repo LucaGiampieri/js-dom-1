@@ -28,23 +28,34 @@ const superButton = document.querySelector('.superButton');
 
 superButton.addEventListener('click', function () {
         if (buttonOn.classList.contains("displayBlock")) {
+            
             buttonOff.classList.add("displayBlock");
             buttonOff.classList.remove("displayNone");
+
             buttonOn.classList.add("displayNone");
             buttonOn.classList.remove("displayBlock");
+
             photoLampOn.classList.add("displayNone");
             photoLampOn.classList.remove("displayBlock");
+
             photoLampOff.classList.add("displayBlock");
             photoLampOff.classList.remove("displayNone");
         } else {
-            photoLampOn.classList.add("displayBlock");
-            photoLampOn.classList.remove("displayNone");
-            buttonOn.classList.add("displayBlock");
-            buttonOn.classList.remove("displayNone");
-            photoLampOff.classList.add("displayNone");
-            photoLampOff.classList.remove("displayBlock");
             buttonOff.classList.add("displayNone");
             buttonOff.classList.remove("displayBlock");
+              
+            buttonOn.classList.add("displayBlock");
+            buttonOn.classList.remove("displayNone");
+            
+            photoLampOn.classList.add("displayBlock");
+            photoLampOn.classList.remove("displayNone");
+
+          
+
+            photoLampOff.classList.add("displayNone");
+            photoLampOff.classList.remove("displayBlock");
+
+            
         }
     }
 )
