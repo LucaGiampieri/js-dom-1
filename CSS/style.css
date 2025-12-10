@@ -9,11 +9,16 @@
     display: none;
 }
 
+.sectionContainer{
+    display: flex;
+    justify-content: space-evenly;
+}
+
 .container {
     display: flex;
     align-items: center;
     margin-top: 5%;
-    margin-left: 5%;
+    
 }
 
 .button{
