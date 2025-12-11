@@ -6,10 +6,10 @@ const photoLamp = document.getElementById("photoLamp");
 
 button.addEventListener('click', () => {
     if (photoLamp.src.includes("yellow_lamp.png")) {
-        photoLamp.src = "../img/white_lamp.png";
+        photoLamp.src = "./img/white_lamp.png";
         button.innerText = 'ACCENDI';
     } else {
-        photoLamp.src = "../img/yellow_lamp.png";
+        photoLamp.src = "./img/yellow_lamp.png";
         button.innerText = 'SPEGNI';
     }
 });
@@ -50,8 +50,6 @@ superButton.addEventListener('click', function () {
             photoLampOn.classList.add("displayBlock");
             photoLampOn.classList.remove("displayNone");
 
-          
-
             photoLampOff.classList.add("displayNone");
             photoLampOff.classList.remove("displayBlock");
 
@@ -59,3 +57,4 @@ superButton.addEventListener('click', function () {
         }
     }
 )
+
